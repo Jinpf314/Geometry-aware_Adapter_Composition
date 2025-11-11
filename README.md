@@ -1,0 +1,2 @@
+# Geometry-aware_Adapter_Composition
+Code for: Beyond Adapter Retrieval: Latent Geometry-Preserving Composition via Sparse Task Projection
